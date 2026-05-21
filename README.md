@@ -16,9 +16,10 @@
 
 ```
 .
+├── data_collection.ipynb       # Raspberry Pi 측 데이터 수집 파이프라인 정의 + 결과 검증·시각화
 ├── rowhammer_detection.ipynb   # 전체 실험 코드 (전처리 → 학습 → 평가)
 └── assets/
-    └── architecture.png              # 모델 아키텍처 다이어그램
+    └── architecture.png        # 모델 아키텍처 다이어그램
 ```
 
 ---
@@ -29,6 +30,8 @@
 **워크로드**: [MiBench](https://github.com/embecosm/mibench) 벤치마크 (Bitcount, CRC32, Dijkstra, FFT, Quicksort, SHA, Susan)  
 **해머링 프로세스**: [rowhammer_rpi3](https://github.com/nicolas-abril/rowhammer_rpi3) 참고  
 **라벨**: Rowhammer 해머링 프로세스 유무 기반 이진 분류 (`0=Normal`, `1=Attack`)
+
+수집 파이프라인(perf 카운터 + 환경 센서 동기 기록, 환경 조건별 자동 가열·전압 변경, 20s × N-cycle 스케줄)과 CSV 스키마, 결과 검증·시각화는 [`data_collection.ipynb`](data_collection.ipynb) 에 정리되어 있다.
 
 ### 입력 피처 (6채널)
 
