@@ -1,6 +1,8 @@
 # Environment-Conditioned Hammering-Precursor Monitoring for Reliable Embedded Systems
 
-> 고신뢰 임베디드 시스템을 위한 환경 조건 기반 해머링 전조 모니터링
+> [고신뢰 임베디드 시스템을 위한 환경 조건 기반 해머링 전조 모니터링](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12930060)
+
+한국컴퓨터종합학술대회(KCC 2026) **학부생/주니어 논문경진대회 장려상**
 
 ---
 
